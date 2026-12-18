@@ -1,0 +1,44 @@
+{
+  "author": "Pak Feroza",
+  "build": {
+    "appId": "com.pakferoza.app",
+    "directories": {
+      "output": "dist"
+    },
+    "dmg": {
+      "artifactName": "${productName}-macOS.${ext}"
+    },
+    "files": [
+      "main.js",
+      "phone_link_server.js",
+      "auth_server.js",
+      "app/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.business",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "icon": "build/icon.icns"
+    },
+    "portable": {
+      "artifactName": "${productName}-Windows-Portable.${ext}"
+    },
+    "productName": "Pak Feroza",
+    "win": {
+      "target": "portable",
+      "icon": "build/icon.ico"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.2",
+    "electron-builder": "^26.18.0"
+  },
+  "description": "Pak Feroza \u2014 desktop app (Flutter web build wrapped in Electron)",
+  "license": "ISC",
+  "main": "main.js",
+  "name": "pakferoza-desktop",
+  "version": "1.0.0"
+}

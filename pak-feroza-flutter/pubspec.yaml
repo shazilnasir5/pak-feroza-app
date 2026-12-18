@@ -1,0 +1,87 @@
+name: na_traders
+description: "Pak Feroza — standalone business app (Flutter port of the HTML app)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+  flutter: '>=3.35.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  crypto: ^3.0.3
+  shared_preferences: ^2.3.3
+  mobile_scanner: ^7.0.0
+  barcode_widget: ^2.0.4
+  file_picker: ^8.1.4
+  share_plus: ^10.1.2
+  path_provider: ^2.1.4
+  url_launcher: ^6.3.1
+  pdf: ^3.11.1
+  printing: ^5.14.2
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  google_sign_in: ^6.2.1
+  cloud_firestore: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/logo_mark.png
+    - assets/na-traders-backup.json
+    # Pak Feroza template graphics, sliced from
+    # Pak_Feroza_Updated_Quotation.pdf page 1 — the documents use
+    # the template exactly as given; only the table is drawn on top.
+    - assets/pf_template_bg.jpg
+    - assets/pf_template_p2.jpg
+    - assets/pf_header.jpg
+    - assets/pf_footer.jpg
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-ExtraBold.ttf
+          weight: 800
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald-Variable.ttf
+          weight: 500
+        - asset: assets/fonts/Oswald-Variable.ttf
+          weight: 600
+        - asset: assets/fonts/Oswald-Variable.ttf
+          weight: 700
+    # Roboto bundled: desktop/web must not depend on Google Fonts CDN —
+    # offline the default text was invisible. (SDK's Roboto files.)
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Roboto-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Roboto-Italic.ttf
+          style: italic
+          weight: 400
+        - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Roboto-BoldItalic.ttf
+          style: italic
+          weight: 700
+        - asset: assets/fonts/Roboto-Black.ttf
+          weight: 900
